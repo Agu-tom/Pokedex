@@ -1,19 +1,13 @@
-POKÉDEX — GUIDE RAPIDE
+POKEDEX - VERSION FRANCAISE V4
 
-1. Décompressez le ZIP.
-2. Ouvrez le dossier Pokedex dans VS Code.
-3. Ouvrez index.html avec votre aperçu intégré ou avec Live Server.
-4. Une connexion Internet est nécessaire : le site récupère les données et les illustrations depuis PokéAPI et le dépôt officiel des sprites PokeAPI.
+Fonctionnalites :
+- 1 025 Pokemon, noms français (recherche aussi en anglais)
+- Filtres génération, types, mono-type/double-type, stade évolutif et couleur
+- Nouveau filtre « Pokémon légendaires uniquement »
+- Tri par numéro, nom ou couleur
+- Fiches détaillées et chaînes évolutives
 
-FONCTIONNALITÉS
-- Recherche par nom français ou anglais, ou numéro national.
-- Noms français officiels pour les Pokémon, y compris dans les fiches et les lignées évolutives.
-- Filtre par génération I à IX.
-- Tri par numéro croissant/décroissant et par nom.
-- Filtres multi-types (un Pokémon peut donc correspondre à deux types sélectionnés).
-- Option double type uniquement.
-- Filtre par stade évolutif : niveau 1, niveau 2, niveau 3 ou supérieur.
-- Fiche détaillée avec nom français lorsqu'il est disponible, types, génération et lignée évolutive.
-- Affichage progressif par pages pour garder le site fluide.
-
-Les noms français sont chargés depuis les données de PokéAPI ; les données et illustrations sont fournies à la volée par PokéAPI. Projet fan-made non officiel.
+Pour activer le filtre légendaire, coche la case dans les options de filtres.
+Les espèces sont vérifiées via l'API PokéAPI (is_legendary). Cette vérification est chargée à la demande et mise en cache pendant la session.
+Connexion Internet requise pour les données et images.
+Ouvre index.html dans un navigateur.
