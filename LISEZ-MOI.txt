@@ -1,0 +1,19 @@
+POKÉDEX — GUIDE RAPIDE
+
+1. Décompressez le ZIP.
+2. Ouvrez le dossier Pokedex dans VS Code.
+3. Ouvrez index.html avec votre aperçu intégré ou avec Live Server.
+4. Une connexion Internet est nécessaire : le site récupère les données et les illustrations depuis PokéAPI et le dépôt officiel des sprites PokeAPI.
+
+FONCTIONNALITÉS
+- Recherche par nom français ou anglais, ou numéro national.
+- Noms français officiels pour les Pokémon, y compris dans les fiches et les lignées évolutives.
+- Filtre par génération I à IX.
+- Tri par numéro croissant/décroissant et par nom.
+- Filtres multi-types (un Pokémon peut donc correspondre à deux types sélectionnés).
+- Option double type uniquement.
+- Filtre par stade évolutif : niveau 1, niveau 2, niveau 3 ou supérieur.
+- Fiche détaillée avec nom français lorsqu'il est disponible, types, génération et lignée évolutive.
+- Affichage progressif par pages pour garder le site fluide.
+
+Les noms français sont chargés depuis les données de PokéAPI ; les données et illustrations sont fournies à la volée par PokéAPI. Projet fan-made non officiel.

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111827"><title>Pokédex — Explore tous les Pokémon</title>
+  <link rel="preconnect" href="https://pokeapi.co"><link rel="preconnect" href="https://raw.githubusercontent.com">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="#top"><span class="ball"><i></i></span><span>POKÉ<span class="brand-accent">DEX</span><small>LA GRANDE BASE POKÉMON</small></span></a><div class="top-note">#001 → #1025 <span>•</span> Toutes les générations</div></header>
+<main id="top">
+  <section class="hero"><div class="hero-copy"><p class="eyebrow">EXPLORE · COMPARE · DÉCOUVRE</p><h1>Le monde Pokémon,<br><em>à portée de recherche.</em></h1><p class="hero-sub">Retrouve tes Pokémon préférés, filtre-les par génération, type ou stade d'évolution.</p></div><div class="hero-orb"><div class="orb-ball"><span></span></div><b>POKÉMON</b><small>OFFICIAL DATABASE</small></div></section>
+  <section class="toolbar" aria-label="Recherche et filtres">
+    <div class="search-wrap"><span class="search-icon">⌕</span><input id="search" type="search" placeholder="Rechercher un Pokémon ou son numéro…" autocomplete="off"><kbd>/</kbd></div>
+    <div class="filter-grid">
+      <label class="filter-field"><span>GÉNÉRATION</span><select id="generation"><option value="all">Toutes les générations</option><option value="1">Génération I · Kanto</option><option value="2">Génération II · Johto</option><option value="3">Génération III · Hoenn</option><option value="4">Génération IV · Sinnoh</option><option value="5">Génération V · Unys</option><option value="6">Génération VI · Kalos</option><option value="7">Génération VII · Alola</option><option value="8">Génération VIII · Galar</option><option value="9">Génération IX · Paldea</option></select></label>
+      <label class="filter-field"><span>ORDRE</span><select id="sort"><option value="asc">Numéro croissant</option><option value="desc">Numéro décroissant</option><option value="az">Nom A → Z</option><option value="za">Nom Z → A</option><option value="color">Couleur</option></select></label>
+      <label class="filter-field"><span>COULEUR</span><select id="color"><option value="all">Toutes les couleurs</option><option value="black">Noir</option><option value="blue">Bleu</option><option value="brown">Marron</option><option value="gray">Gris</option><option value="green">Vert</option><option value="pink">Rose</option><option value="purple">Violet</option><option value="red">Rouge</option><option value="white">Blanc</option><option value="yellow">Jaune</option></select></label>
+      <label class="filter-field"><span>ÉVOLUTION</span><select id="stage"><option value="all">Tous les stades</option><option value="1">Niveau 1 · Sans évolution préalable</option><option value="2">Niveau 2 · Évolution intermédiaire</option><option value="3">Niveau 3 · Dernier stade (et +)</option></select></label>
+      <button id="reset" class="reset-btn" type="button">↺ Réinitialiser</button>
+    </div>
+    <div class="type-heading"><span>FILTRER PAR TYPE</span><small>Tu peux en sélectionner plusieurs</small></div>
+    <div class="type-list" id="typeList"></div>
+    <div class="type-options"><label class="checkline"><input id="singleOnly" type="checkbox"><span>Un seul type uniquement</span></label><label class="checkline"><input id="dualOnly" type="checkbox"><span>Double type uniquement</span></label><label class="checkline"><input id="matchAll" type="checkbox"><span>Doit posséder tous les types sélectionnés</span></label></div>
+  </section>
+  <section class="results-head"><div><p class="eyebrow">TON POKÉDEX</p><h2><span id="resultCount">Chargement…</span> <small>Pokémon trouvés</small></h2></div><div class="results-right"><span id="status" class="status">Connexion à la base…</span><button id="loadMore" class="load-more" hidden>Afficher plus</button></div></section>
+  <section id="grid" class="pokemon-grid" aria-live="polite"><div class="loading"><div class="spinner"></div><b>Ouverture du Pokédex…</b><span>Récupération des Pokémon</span></div></section>
+  <div id="empty" class="empty" hidden><div>◌</div><h3>Aucun Pokémon trouvé</h3><p>Essaie de modifier tes filtres ou ta recherche.</p></div>
+  <footer><span>POKÉDEX FAN-MADE</span><span>Données et illustrations via PokéAPI · Non affilié à Nintendo ou The Pokémon Company</span></footer>
+</main>
+<div id="modal" class="modal" hidden><div class="modal-backdrop" data-close></div><article class="modal-card"><button class="modal-close" data-close aria-label="Fermer">×</button><div id="modalContent"></div></article></div>
+</body></html>
