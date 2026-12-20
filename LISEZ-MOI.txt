@@ -5,7 +5,7 @@ Fonctionnalites :
 - Filtres génération, types, mono-type/double-type, stade évolutif et couleur
 - Nouveau filtre « Pokémon légendaires uniquement »
 - Tri par numéro, nom ou couleur
-- Fiches détaillées et chaînes évolutives
+- Fiches détaillées avec entrées du Pokédex en français et chaînes évolutives
 
 Pour activer le filtre légendaire, coche la case dans les options de filtres.
 Les espèces sont vérifiées via l'API PokéAPI (is_legendary). Cette vérification est chargée à la demande et mise en cache pendant la session.
