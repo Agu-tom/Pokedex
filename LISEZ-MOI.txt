@@ -11,3 +11,5 @@ Pour activer le filtre légendaire, coche la case dans les options de filtres.
 Les espèces sont vérifiées via l'API PokéAPI (is_legendary). Cette vérification est chargée à la demande et mise en cache pendant la session.
 Connexion Internet requise pour les données et images.
 Ouvre index.html dans un navigateur.
+
+- Fiches Pokémon : sélection des cartes JCC rares uniquement (raretés élevées), chargement optimisé et affichage progressif par lots de 48 cartes.

@@ -3,8 +3,9 @@
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#111827"><title>Pokédex — Explore tous les Pokémon</title>
-  <link rel="preconnect" href="https://pokeapi.co"><link rel="preconnect" href="https://raw.githubusercontent.com">
+  <link rel="preconnect" href="https://pokeapi.co"><link rel="preconnect" href="https://raw.githubusercontent.com"><link rel="preconnect" href="https://api.tcgdex.net"><link rel="preconnect" href="https://assets.tcgdex.net">
   <link rel="stylesheet" href="style.css">
+  <script src="cartes-secours.js" defer></script>
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -27,7 +28,7 @@
   <section class="results-head"><div><p class="eyebrow">TON POKÉDEX</p><h2><span id="resultCount">Chargement…</span> <small>Pokémon trouvés</small></h2></div><div class="results-right"><span id="status" class="status">Connexion à la base…</span><button id="loadMore" class="load-more" hidden>Afficher plus</button></div></section>
   <section id="grid" class="pokemon-grid" aria-live="polite"><div class="loading"><div class="spinner"></div><b>Ouverture du Pokédex…</b><span>Récupération des Pokémon</span></div></section>
   <div id="empty" class="empty" hidden><div>◌</div><h3>Aucun Pokémon trouvé</h3><p>Essaie de modifier tes filtres ou ta recherche.</p></div>
-  <footer><span>POKÉDEX FAN-MADE</span><span>Données et illustrations via PokéAPI · Non affilié à Nintendo ou The Pokémon Company</span></footer>
+  <footer><span>POKÉDEX FAN-MADE</span><span>PokéAPI · Cartes via TCGdex · Fan-made, non affilié à Nintendo ou The Pokémon Company</span></footer>
 </main>
 <div id="modal" class="modal" hidden><div class="modal-backdrop" data-close></div><article class="modal-card"><button class="modal-close" data-close aria-label="Fermer">×</button><div id="modalContent"></div></article></div>
 </body></html>
